@@ -1,0 +1,48 @@
+/*---Resret---*/
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+/*---Reset---*/
+/*Define the color variables with light mode by default*/
+:root {
+    --backgraund-color: #f4f4f4;
+    --surface-color: #fdfdff;
+    --text-color: #1a2744;
+    --button-color: #008fff;
+}
+
+.dark-mode {
+    --backgraund-color: #1a2744;
+    --surface-color: #23345a;
+    --text-color: #f4f4fb;
+    --button-color: #45adff;
+}   
+
+/*---General---*/
+body {
+    background-color: var(--backgraund-color);
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/*---Text style---*/
+h1, h2, p { 
+    color: var(--text-color);
+
+}
+
+/*--components--*/
+
+
+/*layout*/
+#imageContainer {
+    width: 20%;
+}
+
+#imageContainer img {
+    width: 100%;
+    border-radius: 100%;
+}
